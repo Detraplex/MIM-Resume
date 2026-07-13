@@ -1,0 +1,11 @@
+[too.pylint]
+max-line-length = 120
+disable = ["W1203"]
+
+[tool.black]
+line-length = 120
+disable = ["py311"]
+
+[tool.isort]
+profile = "black"
+src_paths = ["pageserver", "tests"]

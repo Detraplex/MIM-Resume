@@ -1,0 +1,11 @@
+/* 
+ * Trivial style sheet for a trivial page 
+ */
+
+body {
+  background-color: rgb(245, 248, 169);
+}
+
+p {
+  color: #035f07;
+}

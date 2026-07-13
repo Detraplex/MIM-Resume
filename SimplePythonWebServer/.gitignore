@@ -1,0 +1,5 @@
+venv
+*.ini
+*.out
+,pypid
+tests/
